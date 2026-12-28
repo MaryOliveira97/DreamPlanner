@@ -1,15 +1,19 @@
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(180deg,#2a1650,#4a2575 55%,#7b4a9e);color:#fff;min-height:100vh;font-size:18px}
-.topo{background:linear-gradient(135deg,#5b2a86,#b04a8a);color:white;padding:34px 20px;text-align:center}
-.topo h1{margin:0;font-size:40px}
-.topo p{margin-top:10px;font-size:18px;opacity:.92}
-.menu{display:flex;justify-content:center;gap:10px;padding:16px 10px;background:rgba(255,255,255,.08);flex-wrap:wrap}
-.menu button{background:#8a5fc0;color:white;border:none;border-radius:14px;padding:14px 16px;cursor:pointer;font-size:16px;font-weight:bold}
-.conteudo{width:94%;max-width:900px;margin:24px auto 60px}
-.resumo{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.card{background:rgba(255,255,255,.14);padding:28px 16px;border-radius:22px;box-shadow:0 10px 24px rgba(0,0,0,.28);text-align:center;color:#fff}
-.card h3{margin:0 0 12px;font-size:20px}
-.card p{font-size:34px;font-weight:bold;margin:0}
-input,select{width:100%;padding:18px;margin:8px 0;border-radius:14px;border:1px solid #b79ad6;font-size:18px;background:rgba(255,255,255,.95)}
-button{font-size:18px;padding:16px 22px;border-radius:14px;border:none;background:#b04a8a;color:#fff;font-weight:bold;margin:8px 6px 8px 0}
-h2,h3{font-size:26px;margin:28px 0 12px}
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(180deg,#2a1650,#4a2575 55%,#7b4a9e);color:#fff;min-height:100vh;font-size:20px}
+.topo{background:linear-gradient(135deg,#5b2a86,#b04a8a);padding:44px 20px;text-align:center}
+.topo h1{margin:0;font-size:48px}
+.topo p{margin-top:12px;font-size:22px;opacity:.92}
+.menu{display:flex;justify-content:center;gap:12px;padding:20px 10px;background:rgba(255,255,255,.08);flex-wrap:wrap}
+.menu button{background:#8a5fc0;color:#fff;border:none;border-radius:16px;padding:18px 20px;font-size:19px;font-weight:bold}
+.conteudo{width:94%;max-width:900px;margin:30px auto 80px}
+.resumo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:rgba(255,255,255,.14);padding:40px 18px;border-radius:26px;box-shadow:0 10px 24px rgba(0,0,0,.28);text-align:center}
+.card h3{margin:0 0 14px;font-size:24px}
+.card p{font-size:42px;font-weight:bold;margin:0}
+input,select{width:100%;padding:16px;margin:10px 0;border-radius:14px;border:1px solid #b79ad6;font-size:19px;background:rgba(255,255,255,.95)}
+button{font-size:20px;padding:20px 26px;border-radius:16px;border:none;background:#b04a8a;color:#fff;font-weight:bold;margin:10px 6px 10px 0}
+h2{font-size:34px;margin:40px 0 16px}
+h3{font-size:28px;margin:32px 0 14px}
+label{font-size:20px;font-weight:bold}
+li{font-size:20px;margin:12px 0}
+
